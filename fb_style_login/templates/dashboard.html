@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div style="text-align:center;">
+        <img 
+            src="/static/uploads/{{ profile_image }}" 
+            alt="Profile Picture"
+            style="
+                width:120px;
+                height:120px;
+                border-radius:50%;
+                object-fit:cover;
+                margin-bottom:15px;
+            "
+        >
+    </div>
+
+    <h2 class="welcome-title">Welcome, {{ username }}</h2>
+
+    <p><strong>Email:</strong> {{ email }}</p>
+    <p><strong>Birthday:</strong> {{ birthday }}</p>
+    <p><strong>Phone:</strong> {{ phone }}</p>
+
+    <a href="/logout">
+        <button style="margin-top:20px;">Logout</button>
+    </a>
+</div>
+
+</body>
+</html>

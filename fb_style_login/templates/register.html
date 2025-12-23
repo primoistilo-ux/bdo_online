@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Account</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+        <span class="blue">BDO</span><span class="gold">online</span>
+    </div>
+
+    <h2 class="welcome-title">Create Account</h2>
+
+    <form method="POST">
+        <label>Email</label>
+        <input type="email" name="email" required>
+
+        <label>Username</label>
+        <input type="text" name="username" required>
+
+        <label>Password</label>
+        <input type="password" name="password" required>
+
+        <label>Birthday</label>
+        <input type="date" name="birthday" required>
+
+        <label>Mobile Number</label>
+        <input type="text" name="phone" required>
+
+       <button onclick="this.disabled=true; this.innerText='Submitting...'; this.form.submit();">
+  Sign Up
+</button>
+
+</button>
+
+    </form>
+
+    <div class="footer">
+        Already have an account? <a href="/login">Log in</a>
+    </div>
+</div>
+
+</body>
+</html>

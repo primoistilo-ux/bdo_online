@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OTP Verification</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+        <span class="blue">BDO</span><span class="gold">online</span>
+    </div>
+
+    <h2 class="welcome-title">OTP Verification</h2>
+
+    {% if error %}
+        <div style="
+            background:#fdecea;
+            color:#b02a37;
+            padding:10px;
+            border-radius:6px;
+            margin-bottom:16px;
+            font-size:14px;
+            text-align:center;
+        ">
+            {{ error }}
+        </div>
+    {% endif %}
+
+    <form method="POST">
+        <label>Enter OTP</label>
+        <input type="text" name="otp" required>
+
+        <button type="submit">Verify</button>
+    </form>
+
+    <div class="footer">
+        Attempt {{ session.get('otp_attempts', 0) }} of 3
+    </div>
+</div>
+
+</body>
+</html>

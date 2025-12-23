@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BDO Online</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="logo">
+        <span class="blue">BDO</span><span class="gold">online</span>
+    </div>
+
+    <h2 class="welcome-title">Welcome to BDO Online</h2>
+
+{% if request.args.get('signup') == 'success' %}
+    <p style="color:green;">Registration successful. Please log in.</p>
+
+{% endif %}
+
+<form method="POST">
+    <label>Email or Username</label>
+    <input type="text" name="email" required>
+
+    <label>Password</label>
+    <input type="password" name="password" required>
+
+    <button type="submit">Log in</button>
+</form>
+
+
+    <div class="footer">
+        Don’t have an account yet? <a href="/register">Sign up</a>
+    </div>
+</div>
+
+</body>
+</html>
